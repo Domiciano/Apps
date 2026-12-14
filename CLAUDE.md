@@ -15,9 +15,9 @@ El contenido **no está dentro de `classnotesapp/`**: la app lo descarga en tiem
 ejecución desde `raw.githubusercontent.com`, así que editar una lección y pushear la
 actualiza en el sitio ya desplegado, sin rebuild.
 
-Este repo comparte base de código con `Compunet2-252`. Todo lo que no sea contenido,
+Este repo comparte base de código con `ComputacionInternetII`. Todo lo que no sea contenido,
 tema o remotos debe mantenerse **idéntico** entre los dos — ver el `CLAUDE.md` de la
-carpeta contenedora `CoursesPlatform/`.
+carpeta contenedora `Docencia/`.
 
 ## Comandos (desde `classnotesapp/`)
 
@@ -418,7 +418,7 @@ Documentación completa en `analitics/` de la carpeta contenedora. Lo que vive a
 - `src/auth/` — login con Google, perfil y consentimientos. Proyecto Firebase
   `facelogprueba`, `courseId: moviles`.
 
-Los tres son **idénticos byte a byte** a los de `Compunet2-252`; lo único que cambia son
+Los tres son **idénticos byte a byte** a los de `ComputacionInternetII`; lo único que cambia son
 `firebaseConfig.js`, `loginBranding.js`, `colors.js` y `aiCourseHint` en
 `content/config.js`. Cualquier cambio de plataforma se escribe una vez y se copia literal.
 
@@ -428,4 +428,4 @@ Los tres son **idénticos byte a byte** a los de `Compunet2-252`; lo único que 
 Computación en Internet II y Seminario, y guarda todo en el proyecto Firebase
 `computacion-fcc47`. Cualquier cambio se hace una vez y se copia literal a los tres
 repos. Detalle en la sección «Agenda común de presentaciones» del `CLAUDE.md` de
-`CoursesPlatform/`.
+`Docencia/`.
