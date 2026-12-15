@@ -17,7 +17,7 @@ actualiza en el sitio ya desplegado, sin rebuild.
 
 Este repo comparte base de código con `ComputacionInternetII`. Todo lo que no sea contenido,
 tema o remotos debe mantenerse **idéntico** entre los dos — ver el `CLAUDE.md` del
-proyecto `~/Proyectos/Docencia` (se carga solo, vía `CLAUDE.local.md`).
+proyecto `~/Proyectos/Profesor` (se carga solo, vía `CLAUDE.local.md`).
 
 ## Comandos (desde `classnotesapp/`)
 
@@ -354,7 +354,7 @@ completas están en el `CLAUDE.md` de ese repo, sección «Diagramas interactivo
    **solo por nombre de archivo**, sin ruta. No se descargan, van en el bundle.
 2. Push a **los dos remotos**. `raw.githubusercontent.com` sirve desde `second`.
 3. Si cambiaste algo a mitad de semestre —moviste la lección de semana, la reescribiste,
-   añadiste una nueva—, anótalo en `~/Proyectos/Docencia/analitics/schedule.md` § 4.3. Sin eso, el análisis ve el temario final y supone que siempre fue así.
+   añadiste una nueva—, anótalo en `~/Proyectos/Profesor/analitics/schedule.md` § 4.3. Sin eso, el análisis ve el temario final y supone que siempre fue así.
 
 ## Arquitectura
 
@@ -407,7 +407,7 @@ curso). Persiste la elección en `localStorage`.
 
 ## Módulos del estudio de investigación
 
-Documentación completa en `~/Proyectos/Docencia/analitics/`. Lo que vive aquí:
+Documentación completa en `~/Proyectos/Profesor/analitics/`. Lo que vive aquí:
 
 - `src/analytics/` — sensado de interacciones (F1). **Nada se captura sin
   `students.analyticsConsent === true`**, que se recoge en la pantalla de términos y
@@ -427,4 +427,4 @@ Los tres son **idénticos byte a byte** a los de `ComputacionInternetII`; lo ún
 Computación en Internet II y Seminario, y guarda todo en el proyecto Firebase
 `computacion-fcc47`. Cualquier cambio se hace una vez y se copia literal a los tres
 repos. Detalle en la sección «Agenda común de presentaciones» del `CLAUDE.md` de
-`~/Proyectos/Docencia`.
+`~/Proyectos/Profesor`.
